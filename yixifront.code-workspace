@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../yixiback/yixiback"
+		},
+		{
+			"path": "../../项目相关/乙烯齐聚脚本/pdf_extractor/pdf_extractor"
+		}
+	],
+	"settings": {
+		"workbench.preferredLightColorTheme": "Visual Studio Light"
+	}
+}

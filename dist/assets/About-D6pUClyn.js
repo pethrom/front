@@ -1,0 +1,1 @@
+import{_ as o,c as s,d as t,m as c}from"./index-BaMyr4yA.js";const a={},n={class:"about"};function r(_,e){return c(),s("div",n,e[0]||(e[0]=[t("h1",null,"关于页面",-1),t("p",null,"这是一个使用 Vue 3 和 Vue Router 构建的简单项目。",-1)]))}const u=o(a,[["render",r],["__scopeId","data-v-57cd0cf2"]]);export{u as default};

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vue 项目</title>
+    <!-- 引入JSME分子编辑器库 -->
+    <script type="text/javascript" language="javascript" src="/JSME/jsme/jsme.nocache.js"></script>
+    <script type="text/javascript" language="javascript">
+      // JSME加载完成后的回调函数
+      function jsmeOnLoad() {
+        console.log('JSME库加载完成');
+        // 触发自定义事件，通知Vue组件JSME已准备就绪
+        window.dispatchEvent(new CustomEvent('jsmeReady'));
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-BaMyr4yA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D4mfdoAB.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html> 

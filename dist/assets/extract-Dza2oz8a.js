@@ -1,0 +1,1 @@
+import{a,O as o}from"./index-BaMyr4yA.js";const r="http://localhost:8080/api",c=t=>a.get(`${r}/extract/status/${t}`),i=t=>a.post(`${r}/extract/public/start`,t),u=t=>{const s=o(),e={};return s&&s.username&&(e["X-Username"]=s.username),a.post(`${r}/extract/private/start-to-minio`,t,{headers:e})};export{u as a,c as g,i as s};
